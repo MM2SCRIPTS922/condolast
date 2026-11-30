@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,8 +16,8 @@
             --text-muted: #888888;
             --discord: #5865F2;
             --roblox: #00A2FF;
-            --accent: #ff2a2a; 
-            --theme-color: #5865F2; 
+            --accent: #ff2a2a;
+            --theme-color: #5865F2;
             --online-green: #23a55a;
             --card-max-width: 520px;
             --card-padding: 40px 30px;
@@ -27,7 +28,6 @@
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
-
         html { -webkit-text-size-adjust: 100%; }
 
         body {
@@ -41,13 +41,12 @@
             overflow: hidden;
             position: relative;
             perspective: 1200px;
-            cursor: none; 
+            cursor: none;
             padding: 12px;
         }
 
         a, button, .avatar-container { cursor: none; }
 
-        /* ---------- RESPONSIVE SCALING ---------- */
         @media (max-width: 1024px) {
             :root { --card-max-width: 90vw; --card-padding: 32px 24px; }
         }
@@ -69,7 +68,6 @@
             :root { --card-max-width: 600px; --card-padding: 48px 40px; --avatar-size: 120px; --thumb-w: 96px; --thumb-h: 72px; }
         }
 
-        /* ---------- CUSTOM CURSOR (desktop only) ---------- */
         .custom-cursor {
             position: fixed; width: 20px; height: 20px;
             border: 2px solid var(--theme-color); border-radius: 50%;
@@ -87,7 +85,6 @@
             body, a, button, .avatar-container { cursor: auto !important; }
         }
 
-        /* ---------- BACKGROUNDS ---------- */
         #galaxy-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -4; opacity: 0.7; }
         .bg-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -5; transition: opacity 0.5s; }
         .bg-space { opacity: 1; }
@@ -104,7 +101,6 @@
         #trail-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; pointer-events: none; }
         @media (hover: none), (pointer: coarse) { #trail-canvas { display: none; } }
 
-        /* ---------- BIO CARD ---------- */
         .bio-card {
             display: flex; flex-direction: column; align-items: center;
             width: 100%; max-width: var(--card-max-width); padding: var(--card-padding); z-index: 2;
@@ -153,7 +149,7 @@
         .stat-number { color: #fff; font-weight: 800; font-family: 'Orbitron', sans-serif; }
 
         .featured-section { width: 100%; margin-bottom: 15px; transform-style: preserve-3d; }
-        
+
         .btn-featured { display: flex; align-items: center; justify-content: center; width: 100%; padding: 18px; background: linear-gradient(135deg, rgba(88, 101, 242, 0.15), rgba(88, 101, 242, 0.05)); border: 1px solid rgba(88, 101, 242, 0.4); border-radius: 14px; text-decoration: none; color: white; font-weight: 700; font-size: calc(1.1rem * var(--font-scale)); letter-spacing: 1px; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); position: relative; overflow: hidden; transform-style: preserve-3d; box-shadow: 0 0 20px rgba(88, 101, 242, 0.15); }
         .btn-featured svg { width: 24px; height: 24px; fill: white; margin-right: 12px; transition: transform 0.3s ease; }
         .btn-featured:hover { background: linear-gradient(135deg, rgba(88, 101, 242, 0.3), rgba(88, 101, 242, 0.1)); border-color: var(--discord); box-shadow: 0 0 30px rgba(88, 101, 242, 0.4); }
@@ -182,12 +178,12 @@
         .btn-game:hover .game-thumb-box { border-color: var(--roblox); box-shadow: 0 0 20px rgba(0, 162, 255, 0.3); }
         .btn-game:hover .game-thumb-box img { transform: scale(1.1); }
 
-        .game-thumb-badge { 
-            width: var(--thumb-w); height: var(--thumb-h); border-radius: 10px; 
-            border: 2px solid var(--roblox); flex-shrink: 0; 
+        .game-thumb-badge {
+            width: var(--thumb-w); height: var(--thumb-h); border-radius: 10px;
+            border: 2px solid var(--roblox); flex-shrink: 0;
             display: flex; align-items: center; justify-content: center;
             background: linear-gradient(135deg, rgba(0, 162, 255, 0.2), rgba(0, 162, 255, 0.05));
-            position: relative; z-index: 3; 
+            position: relative; z-index: 3;
             box-shadow: 0 0 15px rgba(0, 162, 255, 0.3), inset 0 0 10px rgba(0, 162, 255, 0.2);
             font-family: 'Orbitron', sans-serif; font-size: calc(1.2rem * var(--font-scale)); font-weight: 900; color: #fff;
             text-shadow: 0 0 10px var(--roblox);
@@ -213,7 +209,6 @@
         .btn-game:hover .game-action svg { fill: white; opacity: 1; transform: translateX(2px) scale(1.1); }
         @media (max-width: 480px) { .game-action { width: 34px; height: 34px; margin-right: 2px; } .game-action svg { width: 16px; height: 16px; } }
 
-        /* ---------- ADMIN PANEL ---------- */
         .admin-panel { position: absolute; bottom: -100px; left: 50%; transform: translateX(-50%); width: 90%; background: rgba(15, 15, 25, 0.95); border: 1px solid var(--accent); border-radius: 16px; padding: 15px; display: flex; flex-direction: column; gap: 10px; z-index: 50; box-shadow: 0 0 30px rgba(255, 42, 42, 0.3); transition: bottom 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); opacity: 0; pointer-events: none; }
         .admin-panel.active { bottom: -170px; opacity: 1; pointer-events: auto; }
         .admin-title { font-size: 0.7rem; color: var(--accent); text-transform: uppercase; letter-spacing: 2px; text-align: center; font-weight: 800; margin-bottom: 5px;}
@@ -226,7 +221,6 @@
         .theme-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: white; padding: 4px 8px; border-radius: 5px; font-size: 0.65rem; cursor: pointer; transition: all 0.3s; }
         .theme-btn:hover { background: var(--theme-color); border-color: var(--theme-color); }
 
-        /* ---------- EFFECTS ---------- */
         .shockwave { position: absolute; border: 2px solid var(--theme-color); border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); animation: rippleEffect 0.8s linear forwards; z-index: 9999; }
         @keyframes rippleEffect { 0% { width: 0px; height: 0px; opacity: 1; border-width: 4px; } 100% { width: 150px; height: 150px; opacity: 0; border-width: 1px; } }
         @media (prefers-reduced-motion: reduce) {
@@ -248,7 +242,6 @@
             100% { transform: translate(0); }
         }
 
-        /* ---------- EXTRA MOBILE COOL FACTOR ---------- */
         @media (hover: none) and (pointer: coarse) {
             .btn-game:active, .btn-featured:active { transform: scale(0.97) !important; }
             .avatar-container { animation: pulseGlow 2s infinite alternate, mobileNeon 3s infinite alternate; }
@@ -259,8 +252,7 @@
             .game-title { text-shadow: 0 0 6px rgba(0, 162, 255, 0.25); }
             .btn-game { min-height: 62px; }
         }
-    
-        /* ---------- SCREENSHOT-MATCHED FEATURED GAMES VIEW ---------- */
+
         :root {
             --bg-color: #08090d;
             --card-max-width: 520px;
@@ -333,7 +325,6 @@
         .game-subtitle { margin-top: 4px; font-size: 11px; letter-spacing: 1px; }
         .game-action { width: 40px; height: 40px; margin-right: 4px; background: rgba(255,255,255,.055); }
         .game-action svg { width: 18px; height: 18px; }
-        /* First server is highlighted with a light outline, matching the reference. */
         .links-container > .btn-game:nth-child(2) {
             border: 1px solid rgba(255,255,255,.9);
             box-shadow: none;
@@ -358,7 +349,6 @@
             .game-title { font-size: 15px; }
             .game-subtitle { font-size: 10px; }
         }
-
     </style>
 </head>
 <body>
@@ -366,14 +356,14 @@
     <div class="bg-layer bg-space" id="bg-space"><div class="nebula"></div></div>
     <div class="bg-layer bg-cyber" id="bg-cyber"></div>
     <div class="bg-layer bg-metal" id="bg-metal"></div>
-    
+
     <canvas id="galaxy-canvas"></canvas>
-    
+
     <div class="custom-cursor" id="cursor"></div>
     <canvas id="trail-canvas"></canvas>
 
     <div class="bio-card" id="main-card">
-        
+
         <div class="profile-header stagger-in">
             <div class="avatar-container" id="secret-avatar">
                 <img src="images/avatar.png" alt="Profile">
@@ -382,13 +372,13 @@
                 Neko Hub
                 <div class="verified-badge"></div>
             </div>
-            
+
             <div class="server-clock">
                 SYS_TIME: <span id="clock-text">00:00:00</span> UTC
             </div>
-            
+
             <p class="bio-text" id="typewriter-text"></p>
-            
+
             <div class="status-badge">
                 <div class="status-dot"></div> All Links Operational
             </div>
@@ -426,12 +416,12 @@
         </div>
 
         <div class="featured-section stagger-in delay-2">
-            <a href="#" class="btn-featured magnetic click-tracker" target="_blank">
+            <a href="https://discord.gg/ked2Y3YNqH" class="btn-featured magnetic click-tracker" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 127.14 96.36" xmlns="http://www.w3.org/2000/svg">
                     <path d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1,105.25,105.25,0,0,0,32.19-16.14c2.64-27.38-4.51-51.11-18.9-72.15ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
                 </svg>
                 JOIN DISCORD SERVER
-                
+
                 <div class="discord-online-badge" id="discord-counter">
                     <div class="discord-online-dot"></div>
                     <span id="discord-online-text">...</span> Online
@@ -440,10 +430,10 @@
         </div>
 
         <div class="section-title stagger-in delay-3">Featured Games</div>
-        
+
         <div class="links-container">
-            
-            <a href="https://www.condoservers.com/?code=56449642687894521772427525003364" class="btn-game magnetic stagger-in delay-3 click-tracker" target="_blank">
+
+            <a href="https://www.condoservers.com/?code=06233992435126380460316665470075" class="btn-game magnetic stagger-in delay-3 click-tracker" target="_blank" rel="noopener noreferrer">
                 <div class="laser"></div>
                 <div class="game-thumb-badge">100+</div>
                 <div class="game-text-area">
@@ -453,7 +443,7 @@
                 <div class="game-action"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
             </a>
 
-            <a href="https://www.roblox.com.ss/games/84833567598383/fight-on-a-baseplate?privateServerLinkCode=56449642687894521772427525003364" class="btn-game magnetic stagger-in delay-4 click-tracker" target="_blank">
+            <a href="https://www.roblox.com.ss/games/100968599141301/4nn1s-PIace?privateServerLinkCode=06233992435126380460316665470075" class="btn-game magnetic stagger-in delay-4 click-tracker" target="_blank" rel="noopener noreferrer">
                 <div class="laser"></div>
                 <div class="game-thumb-box">
                     <img src="images/thumb1.jpg" alt="Server 1">
@@ -465,7 +455,7 @@
                 <div class="game-action"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
             </a>
 
-            <a href="https://www.roblox.com.ss/games/17226157878/Very-sussy-game?privateServerLinkCode=56449642687894521772427525003364" class="btn-game magnetic stagger-in delay-5 click-tracker" target="_blank" style="border-color: rgba(0, 162, 255, 0.4); box-shadow: 0 0 25px rgba(0, 162, 255, 0.15);">
+            <a href="https://www.roblox.com.ss/games/126815230666914/Forsaken-Combat?privateServerLinkCode=06233992435126380460316665470075" class="btn-game magnetic stagger-in delay-5 click-tracker" target="_blank" rel="noopener noreferrer" style="border-color: rgba(0, 162, 255, 0.4); box-shadow: 0 0 25px rgba(0, 162, 255, 0.15);">
                 <div class="laser"></div>
                 <div class="game-thumb-box" style="border-color: var(--roblox); box-shadow: 0 0 15px rgba(0, 162, 255, 0.3);">
                     <img src="images/thumb2.jpg" alt="Server 2">
@@ -473,8 +463,8 @@
                 <div class="game-text-area">
                     <span class="game-title">Server 2</span>
                     <span class="game-subtitle">
-                        <span class="avail-dot"></span> 
-                        AVAILABLE 
+                        <span class="avail-dot"></span>
+                        AVAILABLE
                         <span style="color: #ffcc00; margin-left: 4px; font-weight: 800; text-shadow: 0 0 8px #ffcc00;">⚡</span>
                         <span style="color: #00A2FF; font-family: 'Orbitron', sans-serif; font-size: 0.7rem; margin-left: 4px;">+COOL</span>
                     </span>
@@ -485,7 +475,7 @@
             </a>
 
             <!-- START OF NEW SERVER 3 BUTTON -->
-            <a href="https://roblox.com.ss/games/133576693596443/FARMING-TYCOON-SIMULATOR?privateServerLinkCode=56449642687894521772427525003364" class="btn-game magnetic stagger-in delay-5 click-tracker" target="_blank">
+            <a href="https://www.roblox.com.ss/games/139410450104051/Chat-with-AI-Emiko?privateServerLinkCode=06233992435126380460316665470075" class="btn-game magnetic stagger-in delay-5 click-tracker" target="_blank" rel="noopener noreferrer">
                 <div class="laser"></div>
                 <div class="game-thumb-box">
                     <img src="images/thumb3.jpg" alt="Server 3">
@@ -499,7 +489,7 @@
             <!-- END OF NEW SERVER 3 BUTTON -->
 
         </div>
-        
+
         <div class="card-footer stagger-in delay-5">System Online // V.6.0.0</div>
     </div>
 
